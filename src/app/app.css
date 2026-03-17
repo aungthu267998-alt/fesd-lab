@@ -1,0 +1,13 @@
+h1 {
+  font-size: 3.125rem;
+  color: #333;
+  font-weight: 500;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
